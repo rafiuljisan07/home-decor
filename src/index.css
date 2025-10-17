@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.nav-container a.active {
+    background-color: rgba(0, 128, 0, 0.832);
+    padding: 4px 10px;
+    border: 2px solid rgb(4, 91, 4);
+    border-radius: 10px;
+    color: white;
+}
